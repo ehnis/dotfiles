@@ -1,0 +1,95 @@
+{
+  "display": {
+    "separator": " "
+  },
+  "logo": {
+    "height": 20,
+    "source": "/home/mihikav/.config/fastfetch/logo.png",
+    "type": "kitty-direct",
+    "width": 50
+  },
+  "modules": [
+    "break",
+    {
+      "key": "╭─",
+      "keyColor": "green",
+      "type": "cpu"
+    },
+    {
+      "key": "├─󰢮",
+      "keyColor": "green",
+      "type": "gpu"
+    },
+    {
+      "key": "├─",
+      "keyColor": "green",
+      "type": "disk"
+    },
+    {
+      "key": "├─",
+      "keyColor": "green",
+      "type": "memory"
+    },
+    {
+      "key": "├─󰓡",
+      "keyColor": "green",
+      "type": "swap"
+    },
+    {
+      "key": "├─",
+      "keyColor": "green",
+      "type": "battery"
+    },
+    {
+      "key": "├─",
+      "keyColor": "green",
+      "type": "poweradapter"
+    },
+    {
+      "key": "├─",
+      "keyColor": "green",
+      "type": "gamepad"
+    },
+    {
+      "key": "├─",
+      "keyColor": "green",
+      "type": "bluetooth"
+    },
+    {
+      "key": "├─",
+      "keyColor": "green",
+      "type": "sound"
+    },
+    {
+      "key": "├─",
+      "keyColor": "green",
+      "type": "shell"
+    },
+    {
+      "key": "├─",
+      "keyColor": "green",
+      "type": "de"
+    },
+    {
+      "key": "├─",
+      "keyColor": "green",
+      "type": "wm"
+    },
+    {
+      "key": "├─",
+      "keyColor": "green",
+      "type": "os"
+    },
+    {
+      "format": "{1} {2}",
+      "key": "├─",
+      "keyColor": "green",
+      "type": "kernel"
+    },
+    {
+      "key": "╰─󰅐",
+      "keyColor": "green",
+      "type": "uptime"
+    }
+  ]
+}

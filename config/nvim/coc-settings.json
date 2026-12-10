@@ -1,0 +1,135 @@
+{
+  "diagnostic": {
+    "enable": true,
+    "virtualText": true,
+    "virtualTextCurrentLineOnly": true
+  },
+  "languageserver": {
+    "asm": {
+      "command": "asm-lsp",
+      "filetypes": [
+        "asm",
+        "s",
+        "S"
+      ]
+    },
+    "basedpyright": {
+      "args": [
+        "--stdio"
+      ],
+      "command": "basedpyright-langserver",
+      "filetypes": [
+        "python"
+      ],
+      "rootPatterns": [
+        "pyproject.toml",
+        "setup.py",
+        ".git",
+        ".venv"
+      ],
+      "settings": {
+        "basedpyright": {
+          "analysis": {
+            "autoImportCompletions": true,
+            "typeCheckingMode": "standard"
+          }
+        }
+      }
+    },
+    "clangd": {
+      "command": "clangd",
+      "filetypes": [
+        "c",
+        "cc",
+        "cpp",
+        "c++",
+        "objc",
+        "objcpp"
+      ],
+      "rootPatterns": [
+        "compile_flags.txt",
+        "compile_commands.json"
+      ]
+    },
+    "cmake": {
+      "command": "cmake-language-server",
+      "filetypes": [
+        "cmake"
+      ],
+      "initializationOptions": {
+        "buildDirectory": "build"
+      },
+      "rootPatterns": [
+        "build/"
+      ]
+    },
+    "nixd": {
+      "command": "nixd",
+      "filetypes": [
+        "nix"
+      ],
+      "rootPatterns": [
+        ".nixd.json"
+      ],
+      "settings": {
+        "nixd": {
+          "formatting": {
+            "command": [
+              "nixfmt"
+            ]
+          },
+          "nixpkgs": {
+            "expr": "import (builtins.getFlake \"git+file:///nix/store/xdhkwfyh40xxh4zgw08fsy88b0sblbz6-kekma?rev=83199d0d373dd3ac2b9a1996b1d0263f76ab7a4c&shallow=1\") { system = \"x86_64-linux\"; config.allowUnfree = true; }"
+          },
+          "options": {
+            "home_manager": {
+              "expr": "(builtins.getFlake \"/etc/nixos\").nixosConfigurations.nixos.options.home-manager.users.type.getSubOptions []"
+            },
+            "nixos": {
+              "expr": "(builtins.getFlake \"/etc/nixos\").nixosConfigurations.nixos.options"
+            }
+          }
+        }
+      }
+    },
+    "qml": {
+      "args": [
+        "-E"
+      ],
+      "command": "qmlls",
+      "filetypes": [
+        "qml"
+      ]
+    },
+    "ruff": {
+      "args": [
+        "server"
+      ],
+      "command": "ruff",
+      "filetypes": [
+        "python"
+      ],
+      "rootPatterns": [
+        "pyproject.toml",
+        "ruff.toml",
+        ".git"
+      ],
+      "settings": {
+        "logLevel": "debug"
+      }
+    }
+  },
+  "rust-analyzer": {
+    "check": {
+      "command": "clippy",
+      "extraArgs": [
+        "--",
+        "-W",
+        "clippy::all",
+        "-W",
+        "clippy::pedantic"
+      ]
+    },
+    "serverPath": "rust-analyzer"
+  }
+}
